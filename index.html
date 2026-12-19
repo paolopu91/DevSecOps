@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevSecOps Academy - percorso di studio gratuito</title>
+<meta name="description" content="Percorso interattivo e gratuito per imparare DevSecOps: lezioni, esercizi pratici, risorse gratuite e tracciamento dei progressi.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <div class="brand">
+      <h1>DevSecOps <span>Academy</span></h1>
+      <p class="tag">Percorso di studio gratuito, a tappe, con esercizi pratici</p>
+    </div>
+    <div class="tools">
+      <button id="themeBtn" class="btn ghost" type="button" aria-label="Cambia tema">Tema</button>
+      <button id="exportBtn" class="btn ghost" type="button">Esporta</button>
+      <button id="importBtn" class="btn ghost" type="button">Importa</button>
+      <button id="resetBtn" class="btn ghost danger" type="button">Azzera</button>
+      <input id="importFile" type="file" accept="application/json" hidden>
+    </div>
+  </div>
+  <div class="overall">
+    <div class="bar" role="progressbar" aria-label="Progresso totale" aria-valuemin="0" aria-valuemax="100" id="overallBar"><i id="overallFill"></i></div>
+    <span id="overallText">0%</span>
+  </div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Cerca un argomento (es. docker, SBOM, RBAC)" aria-label="Cerca argomenti">
+    <div class="seg" role="group" aria-label="Filtro">
+      <button type="button" data-f="all" class="on">Tutti</button>
+      <button type="button" data-f="todo">Da fare</button>
+      <button type="button" data-f="done">Completati</button>
+    </div>
+    <button id="nextBtn" class="btn" type="button">Continua da dove eri</button>
+  </div>
+</header>
+
+<main id="map" class="map" aria-live="polite"></main>
+
+<aside id="drawer" class="drawer" aria-hidden="true" role="dialog" aria-labelledby="dTitle">
+  <div class="drawer-in">
+    <button id="closeBtn" class="close" type="button" aria-label="Chiudi">×</button>
+    <p id="dSection" class="muted"></p>
+    <h2 id="dTitle"></h2>
+    <div id="dBody"></div>
+  </div>
+</aside>
+<div id="scrim" class="scrim" hidden></div>
+
+<footer class="foot">
+  <p>Contenuti originali a scopo didattico. I collegamenti portano a risorse esterne gratuite: verifica sempre che siano ancora disponibili e aggiornate. Esercitati solo su sistemi tuoi o di laboratorio. I progressi sono salvati nel tuo browser.</p>
+</footer>
+
+<script src="data-a.js"></script>
+<script src="data-b.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
